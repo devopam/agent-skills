@@ -1,0 +1,14 @@
+{
+  "id": "pci-dss-ssc",
+  "primary_url": "https://www.pcisecuritystandards.org/standards/",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "7b4c79c9eb129a7ba00e8403ad58a178bddcadd2ce0440919b2a55f8acf48ed1",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "domain-fintech",
+  "role": "primary",
+  "title": "PCI DSS"
+}

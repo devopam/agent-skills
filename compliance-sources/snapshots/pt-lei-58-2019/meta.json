@@ -1,0 +1,14 @@
+{
+  "id": "pt-lei-58-2019",
+  "primary_url": "https://diariodarepublica.pt/",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "325a8ab1d3790b3961a58cab033f9a9227aa4ce4dd27e6fa1620092876bc966f",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-eu-pt",
+  "role": "primary",
+  "title": "Lei 58/2019"
+}

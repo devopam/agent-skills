@@ -1,0 +1,14 @@
+{
+  "id": "cy-125i-2018",
+  "primary_url": "https://www.cylaw.org/",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "95ffa82da700bd17c780b6ad0346d340bcde2e69bc273465007cee51146b069c",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-eu-cy",
+  "role": "primary",
+  "title": "Cyprus Law 125(I)/2018"
+}

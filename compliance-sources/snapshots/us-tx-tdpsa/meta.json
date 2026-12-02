@@ -1,0 +1,14 @@
+{
+  "id": "us-tx-tdpsa",
+  "primary_url": "https://www.texasattorneygeneral.gov/consumer-protection/file-consumer-complaint/consumer-privacy-rights/texas-data-privacy-and-security-act",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "04f25563117e82cb76aa56f18811173d8eb3ae25f8717b2e790c45df60372662",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-us-tx",
+  "role": "primary",
+  "title": "TDPSA"
+}

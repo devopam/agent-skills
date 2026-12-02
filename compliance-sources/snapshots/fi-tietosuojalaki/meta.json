@@ -1,0 +1,14 @@
+{
+  "id": "fi-tietosuojalaki",
+  "primary_url": "https://www.finlex.fi/fi/lainsaadanto/2018/1050",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "5ff7f01430272eca7334cf586fbb2fe115e27bc25f056f66a462b40cf73225b8",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-eu-fi",
+  "role": "primary",
+  "title": "Tietosuojalaki 1050/2018"
+}

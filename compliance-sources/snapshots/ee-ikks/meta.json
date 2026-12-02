@@ -1,0 +1,14 @@
+{
+  "id": "ee-ikks",
+  "primary_url": "https://www.riigiteataja.ee/",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "5ca5bdfda703bd795cc0962ec4dfe3c15f0219ef18918be96714e982962b22e1",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-eu-ee",
+  "role": "primary",
+  "title": "Estonian PDPA"
+}

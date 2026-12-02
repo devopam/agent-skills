@@ -1,0 +1,14 @@
+{
+  "id": "uk-gdpr",
+  "primary_url": "https://www.legislation.gov.uk/eur/2016/679",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "a0e5a2d7b534e14f66d927d1fb7eb89fcd7af6a089268cb9720b26f876b403bc",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-uk",
+  "role": "primary",
+  "title": "UK GDPR"
+}

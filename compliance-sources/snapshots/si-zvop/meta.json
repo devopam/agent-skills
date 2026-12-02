@@ -1,0 +1,14 @@
+{
+  "id": "si-zvop",
+  "primary_url": "https://www.uradni-list.si/",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": null,
+  "status": "fetch_error",
+  "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011)>",
+  "attempts": 3,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-eu-si",
+  "role": "primary",
+  "title": "ZVOP"
+}

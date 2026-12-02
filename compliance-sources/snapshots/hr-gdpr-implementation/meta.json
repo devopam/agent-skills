@@ -1,0 +1,14 @@
+{
+  "id": "hr-gdpr-implementation",
+  "primary_url": "https://narodne-novine.nn.hr/",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "509daafd46aa998ae0b69d0461c1bd4fd923ebb79ed4e1ec856b0785984880d6",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-eu-hr",
+  "role": "primary",
+  "title": "Croatian GDPR implementation"
+}

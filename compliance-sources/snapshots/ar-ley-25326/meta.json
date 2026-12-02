@@ -1,0 +1,14 @@
+{
+  "id": "ar-ley-25326",
+  "primary_url": "https://www.argentina.gob.ar/normativa",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "0d73c7ee52b77cf697ac8701f8e3f84d9c0b4b6326bf3f0b5f1d7d3642c84f55",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-ar",
+  "role": "primary",
+  "title": "Argentina Ley 25.326"
+}

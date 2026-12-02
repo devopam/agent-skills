@@ -1,0 +1,14 @@
+{
+  "id": "ca-pipeda",
+  "primary_url": "https://laws-lois.justice.gc.ca/ENG/ACTS/P-8.6/index.html",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "025d9e6ac4cda580e972340b1d624082ded0719331037b5a28bce4c0253fc778",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-ca",
+  "role": "primary",
+  "title": "PIPEDA"
+}

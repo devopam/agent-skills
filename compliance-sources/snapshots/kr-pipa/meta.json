@@ -1,0 +1,14 @@
+{
+  "id": "kr-pipa",
+  "primary_url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=270351",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "79fecd9f38714dd0b4b996385371695f34001867e37496d05e750a39534a03b6",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-kr",
+  "role": "primary",
+  "title": "PIPA"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "my-pdpa-2010",
+  "primary_url": "https://www.pdp.gov.my/ppdpv1/en/akta/pdp-act-2010-en/",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "029edacc0ab8d8aa330614d4d88791b044a6490c7f2572dde77cb7b337670559",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-my",
+  "role": "primary",
+  "title": "Malaysia PDPA 2010"
+}

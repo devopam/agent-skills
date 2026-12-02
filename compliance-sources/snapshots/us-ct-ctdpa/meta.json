@@ -1,0 +1,14 @@
+{
+  "id": "us-ct-ctdpa",
+  "primary_url": "https://portal.ct.gov/ag/sections/privacy/the-connecticut-data-privacy-act",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "eb769e5de2b280955f5f9a600279e57161ac3c1126e2040ca505b0bf251c9d16",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-us-ct",
+  "role": "primary",
+  "title": "CTDPA"
+}

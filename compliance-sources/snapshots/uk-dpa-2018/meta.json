@@ -1,0 +1,14 @@
+{
+  "id": "uk-dpa-2018",
+  "primary_url": "https://www.legislation.gov.uk/ukpga/2018/12",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "9cd906e0951d05753c169ac4ebba3510a8025c9413514db43f77cae3c16e34a6",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-uk",
+  "role": "primary",
+  "title": "Data Protection Act 2018"
+}

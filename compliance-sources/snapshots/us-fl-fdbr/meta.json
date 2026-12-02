@@ -1,0 +1,14 @@
+{
+  "id": "us-fl-fdbr",
+  "primary_url": "https://www.flsenate.gov/",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "abaafd1fcdd379df9b705da930b18082a6b69f80ac934372bb70b6b858f38ccb",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-us-fl",
+  "role": "primary",
+  "title": "Florida FDBR"
+}

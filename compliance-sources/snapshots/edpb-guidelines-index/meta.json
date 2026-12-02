@@ -1,0 +1,14 @@
+{
+  "id": "edpb-guidelines-index",
+  "primary_url": "https://www.edpb.europa.eu/our-work-tools/general-guidance/gdpr-guidelines-recommendations-best-practices_en",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "3f58615b8ffc8f2479e45dc526945bc8f230868aefd6f1ec61f5e2a4279e30f2",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-eu",
+  "role": "interpretation_aid",
+  "title": "EDPB guidelines"
+}

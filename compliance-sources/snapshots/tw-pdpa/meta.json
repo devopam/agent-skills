@@ -1,0 +1,14 @@
+{
+  "id": "tw-pdpa",
+  "primary_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "bfb6208a5bc02f44fc8288a9aa356bcac3674198adbb23fd707a55bbd80cef55",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-tw",
+  "role": "primary",
+  "title": "Taiwan PDPA"
+}

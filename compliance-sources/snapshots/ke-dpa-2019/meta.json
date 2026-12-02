@@ -1,0 +1,14 @@
+{
+  "id": "ke-dpa-2019",
+  "primary_url": "https://new.kenyalaw.org/akn/ke/act/2019/24",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "71689302083ead3f8d7bab5997d2a88d7cd3d321960799127b25ae878beb58d5",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-ke",
+  "role": "primary",
+  "title": "Kenya DPA 2019"
+}

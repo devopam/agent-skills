@@ -1,0 +1,14 @@
+{
+  "id": "sa-pdpl-sdaia",
+  "primary_url": "https://sdaia.gov.sa/en/Research/Pages/DataProtection.aspx",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "d07492159083eccc9b673a2c3f8858ca8eabac06ca6eb93f895b3f12951cbea2",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-sa",
+  "role": "primary",
+  "title": "Saudi PDPL"
+}

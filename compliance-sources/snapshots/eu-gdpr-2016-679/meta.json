@@ -1,0 +1,14 @@
+{
+  "id": "eu-gdpr-2016-679",
+  "primary_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "c44aeb132b21b472545ee47c3dbdd1a812ba47f2f1d9162fbe3b0b87d7056c35",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-eu",
+  "role": "primary",
+  "title": "GDPR"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "mt-dpa",
+  "primary_url": "https://legislation.mt/",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "812e450a139cfdf39badaac175fe31cb3b302565413afe2664f4e069cbfae1d0",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-eu-mt",
+  "role": "primary",
+  "title": "Malta Cap. 586"
+}

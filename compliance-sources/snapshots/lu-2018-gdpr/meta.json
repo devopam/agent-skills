@@ -1,0 +1,14 @@
+{
+  "id": "lu-2018-gdpr",
+  "primary_url": "https://legilux.public.lu/",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "58463a4a64fb86fed51a8f4d01122d2e9cc3e3d7df708c6a340f12a3f57e0c96",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-eu-lu",
+  "role": "primary",
+  "title": "Luxembourg law 1 Aug 2018"
+}

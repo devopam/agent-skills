@@ -1,0 +1,14 @@
+{
+  "id": "at-dsg",
+  "primary_url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001597",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "8824b850cbe51dd2d5275e43ab2ad9a7819211c187b2818a08771171f1667ec2",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-eu-at",
+  "role": "primary",
+  "title": "DSG Austria"
+}

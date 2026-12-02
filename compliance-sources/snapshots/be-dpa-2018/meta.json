@@ -1,0 +1,14 @@
+{
+  "id": "be-dpa-2018",
+  "primary_url": "https://economie.fgov.be/fr/legislation/loi-du-30-juillet-2018-0",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "a91c28a769da49f02bbf55ef918c7e39538fdc9a6089344180df8275ca4d7695",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-eu-be",
+  "role": "primary",
+  "title": "Belgian law 30 July 2018"
+}

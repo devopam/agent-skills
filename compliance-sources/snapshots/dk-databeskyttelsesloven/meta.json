@@ -1,0 +1,14 @@
+{
+  "id": "dk-databeskyttelsesloven",
+  "primary_url": "https://www.retsinformation.dk/",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "0ebbb709a8beb2765568c3651c45662b2f5fadc6cfe618559853da4e0b915cf4",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-eu-dk",
+  "role": "primary",
+  "title": "Databeskyttelsesloven"
+}

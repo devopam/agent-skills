@@ -1,0 +1,14 @@
+{
+  "id": "us-in-icdpa",
+  "primary_url": "https://iga.in.gov/",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "b535227e02035dc51e871da11a3dff28e2945441828844ca9bee5344390d4584",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-us-in",
+  "role": "primary",
+  "title": "Indiana ICDPA"
+}

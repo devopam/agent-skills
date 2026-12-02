@@ -1,0 +1,14 @@
+{
+  "id": "us-or-ocpa",
+  "primary_url": "https://www.oregonlegislature.gov/",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "5700400e7f2d211faee58a37175c8939b18a4597a975c865e6ade91ee7433f3e",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-us-or",
+  "role": "primary",
+  "title": "Oregon OCPA"
+}

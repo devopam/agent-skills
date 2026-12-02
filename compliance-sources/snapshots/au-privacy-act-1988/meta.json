@@ -1,0 +1,14 @@
+{
+  "id": "au-privacy-act-1988",
+  "primary_url": "https://www.legislation.gov.au/C2004A03712/latest/text",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "4c3f90c974cc5ca00f894d8df5c82b3977fe55c7937957c499b6ea71ccf17c14",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-au",
+  "role": "primary",
+  "title": "Privacy Act 1988"
+}

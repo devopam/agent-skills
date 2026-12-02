@@ -1,0 +1,14 @@
+{
+  "id": "us-hipaa-45-cfr-164",
+  "primary_url": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "179cbbe69d2aa143eacdc5f90d199dd5f24694790a3427bf1946e3986a5fd8fa",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "domain-healthcare-pharma",
+  "role": "primary",
+  "title": "45 CFR Part 164"
+}

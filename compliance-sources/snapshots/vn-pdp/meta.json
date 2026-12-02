@@ -1,0 +1,14 @@
+{
+  "id": "vn-pdp",
+  "primary_url": "https://vanban.chinhphu.vn/",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "23146ab7463dd7704acb47432c5a5a665600d65ac4fc68cf101b0ee5e73c3cbe",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-vn",
+  "role": "primary",
+  "title": "Vietnam PDP"
+}

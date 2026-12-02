@@ -1,0 +1,14 @@
+{
+  "id": "adgm-dpr",
+  "primary_url": "https://www.adgm.com/legal-framework/",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "316376121e5d6fb453e789d8f1b5e22ee8b9b8754c76c4c28059cc51de5fa2e6",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-adgm",
+  "role": "primary",
+  "title": "ADGM Data Protection Regulations"
+}

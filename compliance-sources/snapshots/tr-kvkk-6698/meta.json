@@ -1,0 +1,14 @@
+{
+  "id": "tr-kvkk-6698",
+  "primary_url": "https://www.mevzuat.gov.tr/",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "2315be8db2592c6463995cc06f3ace71437a3825834ecf9f8d31b4914d282cf2",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-tr",
+  "role": "primary",
+  "title": "Turkey KVKK 6698"
+}

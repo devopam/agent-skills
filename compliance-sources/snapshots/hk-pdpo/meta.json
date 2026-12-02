@@ -1,0 +1,14 @@
+{
+  "id": "hk-pdpo",
+  "primary_url": "https://www.elegislation.gov.hk/hk/cap486",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "148f0a14aad7607afdd51b6dd3eecdd0096ed69a35aeb91d821c479bcdae43e6",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-hk",
+  "role": "primary",
+  "title": "Hong Kong PDPO Cap. 486"
+}

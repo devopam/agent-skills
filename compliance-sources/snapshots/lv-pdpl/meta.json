@@ -1,0 +1,14 @@
+{
+  "id": "lv-pdpl",
+  "primary_url": "https://likumi.lv/",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "633e48157c34354c729b7587ff19f0a8f3d1025614143f18a62141d34d1bacab",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-eu-lv",
+  "role": "primary",
+  "title": "Latvian PDPL"
+}

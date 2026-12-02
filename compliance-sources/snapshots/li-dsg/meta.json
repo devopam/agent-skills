@@ -1,0 +1,14 @@
+{
+  "id": "li-dsg",
+  "primary_url": "https://www.gesetze.li/",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "4926511dfbecb5af45b68279799772a84971d4bebbef2eef63362a25d78c4e89",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-eu-li",
+  "role": "primary",
+  "title": "Liechtenstein DSG"
+}

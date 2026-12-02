@@ -1,0 +1,14 @@
+{
+  "id": "cz-110-2019",
+  "primary_url": "https://www.zakonyprolidi.cz/",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "6d74329b23ee59619f52682b390d8e830ad80f1c66c2261eb66d2d726d183c37",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-eu-cz",
+  "role": "primary",
+  "title": "Act 110/2019 Sb."
+}

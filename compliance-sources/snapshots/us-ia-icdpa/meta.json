@@ -1,0 +1,14 @@
+{
+  "id": "us-ia-icdpa",
+  "primary_url": "https://www.legis.iowa.gov/",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "4d0541564f35b85f1f8d6a3f4ad35edba8f44e645fe88d46150b03840b1d65f6",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-us-ia",
+  "role": "primary",
+  "title": "Iowa ICDPA"
+}

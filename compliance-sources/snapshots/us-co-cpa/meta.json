@@ -1,0 +1,14 @@
+{
+  "id": "us-co-cpa",
+  "primary_url": "https://coag.gov/office-sections/consumer-protection/consumer-credit-unit/colorado-privacy-act",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "968e880b9cb133ecd61eb341e42ecb09aa049779e1282518a02630420819d707",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-us-co",
+  "role": "primary",
+  "title": "Colorado CPA"
+}

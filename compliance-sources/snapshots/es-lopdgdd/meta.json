@@ -1,0 +1,14 @@
+{
+  "id": "es-lopdgdd",
+  "primary_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "37717c344e6c415ef1d4fb7017bfe442925635d2cc9e4f147b86125f64b0d43d",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-eu-es",
+  "role": "primary",
+  "title": "LOPDGDD"
+}

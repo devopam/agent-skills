@@ -1,0 +1,14 @@
+{
+  "id": "ch-fadp",
+  "primary_url": "https://www.fedlex.admin.ch/eli/cc/2022/491/en",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "b19de4f3f7ea7c1b6a672f4faaefd91e2cc8577c4fdb5f6df38d0cf63bd34f6c",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-ch",
+  "role": "primary",
+  "title": "Swiss FADP / DSG"
+}

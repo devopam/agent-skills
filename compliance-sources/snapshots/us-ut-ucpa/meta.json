@@ -1,0 +1,14 @@
+{
+  "id": "us-ut-ucpa",
+  "primary_url": "https://le.utah.gov/xcode/Title13/Chapter61/13-61.html",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "4e8da33bf0affb945b6afd37895b8df9d4d7831c885668c823b8cdc750cfd291",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-us-ut",
+  "role": "primary",
+  "title": "UCPA"
+}

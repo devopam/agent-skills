@@ -1,0 +1,14 @@
+{
+  "id": "ua-pdp",
+  "primary_url": "https://zakon.rada.gov.ua/",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": null,
+  "status": "fetch_error",
+  "error": "HTTPError: HTTP Error 403: Forbidden",
+  "attempts": 3,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-ua",
+  "role": "primary",
+  "title": "Ukraine Personal Data Protection Law"
+}

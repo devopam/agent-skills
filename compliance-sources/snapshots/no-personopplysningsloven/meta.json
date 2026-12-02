@@ -1,0 +1,14 @@
+{
+  "id": "no-personopplysningsloven",
+  "primary_url": "https://lovdata.no/lov/2018-06-15-38",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "dee480d6341a5f7cbff97771a09701d363d9eeb8b135c4ff42fbb722b85c4911",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-eu-no",
+  "role": "primary",
+  "title": "Personopplysningsloven"
+}

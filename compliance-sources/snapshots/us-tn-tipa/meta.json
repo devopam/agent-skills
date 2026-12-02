@@ -1,0 +1,14 @@
+{
+  "id": "us-tn-tipa",
+  "primary_url": "https://www.capitol.tn.gov/",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "88137aad0cffea39298d669008ad27e7cfa4e97eaebb2ebd432cc83a1eb7c487",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-us-tn",
+  "role": "primary",
+  "title": "Tennessee TIPA"
+}

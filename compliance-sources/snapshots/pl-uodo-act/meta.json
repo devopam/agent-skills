@@ -1,0 +1,14 @@
+{
+  "id": "pl-uodo-act",
+  "primary_url": "https://eli.gov.pl/eli/DU/2018/1000/ogl",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "e98cde6dfb96739a1191704630d66f53dcc76610514aa3a92a836d5d565ac5fe",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-eu-pl",
+  "role": "primary",
+  "title": "Polish DP Act 2018"
+}

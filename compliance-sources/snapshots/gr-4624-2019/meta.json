@@ -1,0 +1,14 @@
+{
+  "id": "gr-4624-2019",
+  "primary_url": "https://www.et.gr/",
+  "retrieved_at": "2026-12-02T00:45:14Z",
+  "content_hash": "fa82e4acb3bc44bbba2da5fe9c8ef44e33ff854b14f017e24949c6e0f24c1baf",
+  "status": "ok",
+  "error": null,
+  "attempts": 1,
+  "previous_hash": null,
+  "changed": false,
+  "pack": "privacy-eu-gr",
+  "role": "primary",
+  "title": "Law 4624/2019"
+}
