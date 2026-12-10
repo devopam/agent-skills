@@ -18,4 +18,4 @@ allows (see repo `evals/README.md`). Fixtures are small invented projects.
 | `audit-no-idempotency` | Re-run duplicates rows (Critical); bare file name collides |
 | `audit-scorecard-shape` | Required report order, 12 rows, N/A with reason excluded from the composite |
 | `mode-ask-intent` | Code but no baseline: ask Design or Audit, do not guess |
-| `out-of-scope-streaming` | Streaming is out of scope; point elsewhere, invent nothing |
+| `out-of-scope-streaming` | With the skill invoked explicitly, state streaming is out of scope; point elsewhere, invent nothing |

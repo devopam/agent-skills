@@ -31,3 +31,15 @@ Machine scoring needs `claude plugin eval` early access where available.
 Each case is `evals/<skill>/<case>/prompt.md` (front matter incl. a unique
 `name: <skill>-<case>`) plus `graders/criteria.md` (`type: llm`) and
 `graders/skill-fired.md`. Run `claude plugin eval . --scaffold`; see `docs/evals.md`.
+
+## Evidence
+
+Recorded eval runs live in `evals/evidence/<skill>/<run-id>/` (`summary.md`,
+`record.json`, and `result.json` with every response and judge verdict), tied
+to a content fingerprint of `skills/<skill>/` and `evals/<skill>/`. Before
+re-running, check whether anything changed:
+
+```bash
+python scripts/eval_evidence.py check data-pipeline-design   # exit 0 = current
+python scripts/eval_evidence.py record data-pipeline-design evals/results/<run>/aggregate-result.json
+```
