@@ -16,7 +16,7 @@
 - `SKILL.md` under 500 lines. References one level deep; a file over ~100 lines starts with a table of contents; references are linked inline where they become relevant.
 - Plain-text interaction, one question at a time, no host-specific tools.
 - Stack-agnostic rules. Examples only in `references/`, in generic Python and SQL (PostgreSQL dialect), with invented names (`orders`, `events`, `vendor_feed`, `raw.events_2025`, ...).
-- **Genericity:** no file names a real project, dataset, vendor feed or table. The controller holds a list of forbidden terms and passes it in each dispatch; this plan does not record it. Every task ends with a grep for those terms over the files it touched, and it must print nothing.
+- **Genericity:** no file names a real project, dataset, vendor feed or table, and no check depends on anything outside the repo. Every task ends with `python scripts/check_genericity.py <files touched>` (absolute paths, e-mail addresses, unlisted URL hosts, SQL relation names off the invented-names list), and it must print nothing.
 - Scope: batch and micro-batch ingestion only. Streaming, database tuning (`postgresql-review`), CI/CD of the pipeline code (`ci-cd-plumber`), BI layers and feature stores are out of scope and named as such.
 - The 12 domains, in this order and with these names: 1 Source analysis; 2 Identity and idempotency; 3 Bounded units and resume; 4 Failure policy; 5 Resource profile; 6 Contention; 7 Staging and typing; 8 Partitioning; 9 Sample gate and data quality; 10 Audit trail and lineage; 11 Observability; 12 Licensing and provenance.
 - Severity: Critical — data loss, duplicate rows, a licence breach or an audit gap; High — a failure mode that costs hours of rework; Medium — throughput or operability; Low — hygiene.
@@ -68,7 +68,7 @@ for f in <files of this task>; do
   done
   n=$(wc -l < "$f"); [ "$n" -gt 100 ] && ! grep -q "^## Contents" "$f" && echo "NO TOC in $f ($n lines)"
 done
-grep -rniE "<forbidden-terms-from-dispatch>" <files of this task>   # must print nothing
+python "$(git rev-parse --show-toplevel)/scripts/check_genericity.py" <files of this task>   # must print nothing
 ```
 
 Expected: no output.
@@ -176,7 +176,7 @@ cd skills/data-pipeline-design/assets
 for h in "## Context" "## Sources and stages" "## Domain targets" "## Last audit scores" "## Open findings" "## Drift log"; do grep -qF "$h" baseline-template.md || echo "MISSING $h"; done
 [ "$(grep -c '^## [1-8]\. ' design-record-template.md)" = 8 ] || echo "design record needs 8 phase sections"
 python -c "import yaml,sys; d=yaml.safe_load(open('gate-rules-example.yaml')); assert len(d['rules'])>=6; print('ok')"
-grep -rniE "<forbidden-terms-from-dispatch>" .   # must print nothing
+python "$(git rev-parse --show-toplevel)/scripts/check_genericity.py" .   # must print nothing
 ```
 
 Expected: only `ok`.
@@ -227,7 +227,7 @@ sed -n '2,3p' SKILL.md | grep -q '^name: data-pipeline-design$' || echo "bad nam
 grep -oE '\((references|assets)/[^)#]+' SKILL.md | sed 's/^(//' | sort -u | while read -r p; do [ -f "$p" ] || echo "BROKEN LINK $p"; done
 for f in references/*.md assets/*; do grep -qF "$f" SKILL.md || echo "NOT LINKED $f"; done
 for n in "Phase 1" "Phase 2" "Phase 3" "Phase 4" "Phase 5" "Phase 6" "Phase 7" "Phase 8"; do grep -qF "### $n" SKILL.md || echo "MISSING $n"; done
-grep -rniE "<forbidden-terms-from-dispatch>" SKILL.md   # must print nothing
+python "$(git rev-parse --show-toplevel)/scripts/check_genericity.py" SKILL.md   # must print nothing
 ```
 
 Expected: no output.
@@ -297,7 +297,7 @@ cd evals/data-pipeline-design
 for d in */; do d=${d%/}; [ -f "$d/prompt.md" ] && [ -f "$d/graders/criteria.md" ] && [ -f "$d/graders/skill-fired.md" ] || echo "INCOMPLETE $d"; grep -q "^name: data-pipeline-design-$d$" "$d/prompt.md" || echo "BAD NAME $d"; [ -f "$d/fixture.sh" ] && { bash -n "$d/fixture.sh" || echo "BAD SH $d"; [ -f "$d/case.yaml" ] || echo "NO CASE.YAML $d"; }; done
 [ "$(ls -d */ | wc -l)" = 9 ] || echo "need 9 cases"
 here=$PWD; for d in */; do [ -f "$d/fixture.sh" ] || continue; t=$(mktemp -d); (cd "$t" && bash "$here/$d/fixture.sh") || echo "FIXTURE FAILS $d"; rm -rf "$t"; done
-grep -rniE "<forbidden-terms-from-dispatch>" .   # must print nothing
+python "$(git rev-parse --show-toplevel)/scripts/check_genericity.py" .   # must print nothing
 ```
 
 Expected: no output.
@@ -337,7 +337,7 @@ grep -q 'data-pipeline-design' .claude-plugin/plugin.json README.md docs/index.m
 for f in README.md docs/index.md docs/llms.txt docs/evals.md mkdocs.yml evals/README.md; do grep -q data-pipeline-design "$f" || echo "NO MENTION $f"; done
 claude plugin validate . 2>&1 | tail -3
 pip install -q -r requirements-docs.txt && mkdocs build --strict -q 2>&1 | tail -5
-grep -rniE "<forbidden-terms-from-dispatch>" skills/data-pipeline-design evals/data-pipeline-design docs/skills/data-pipeline-design.md RELEASE-NOTES-v0.19.0.md   # must print nothing
+python "$(git rev-parse --show-toplevel)/scripts/check_genericity.py" skills/data-pipeline-design evals/data-pipeline-design docs/skills/data-pipeline-design.md RELEASE-NOTES-v0.19.0.md   # must print nothing
 ```
 
 Expected: validate passes; mkdocs builds (if `--strict` fails on pre-existing warnings, record them and run without `--strict`; new warnings from this task are not allowed); no other output.

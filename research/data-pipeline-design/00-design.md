@@ -174,15 +174,20 @@ the sibling skills. All fixtures are small invented repos or briefs.
 
 README skills table; `docs/skills/data-pipeline-design.md`; `docs/llms.txt`;
 `mkdocs.yml` nav; `evals/README.md` inventory; `.claude-plugin/plugin.json`
-version 0.18.0 and description; `CHANGELOG.md`; `RELEASE-NOTES-v0.18.0.md`;
+version 0.19.0 and description; `CHANGELOG.md`; `RELEASE-NOTES-v0.19.0.md`;
 `claude plugin validate .` passes.
 
 ## Genericity check
 
-Before each commit, a grep over `skills/data-pipeline-design/` and
-`evals/data-pipeline-design/` for the originating project's name, its source
-names and its table names returns nothing. The list of terms lives outside this
-repo (in the author's session), so the repo never records them.
+The skill must not leak the project its practices came from, and the check must
+not depend on anything outside this repo. So it enforces the inverse of a
+denylist: examples use only invented names, and nothing points at a real
+machine, host or person. `scripts/check_genericity.py` flags absolute paths,
+e-mail addresses, URLs whose host is not on a short allowlist, and SQL relation
+names that are not on an invented-names list. It runs before each commit over
+`skills/data-pipeline-design/`, `evals/data-pipeline-design/` and the skill's
+doc page, and must print nothing. Adding a new example name means adding it to
+the allowlist in the script, in review.
 
 ## Delivery
 
