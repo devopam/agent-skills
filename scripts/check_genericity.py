@@ -45,7 +45,7 @@ ALLOWED_HOSTS = {
 # Invented relation names usable in examples. Schema qualifiers are checked
 # separately against ALLOWED_SCHEMAS.
 ALLOWED_RELATIONS = {
-    "orders", "order_items", "customers", "events", "vendor_feed", "tenants",
+    "vendor_feed_sample", "orders", "order_items", "customers", "events", "vendor_feed", "tenants",
     "products", "payments", "sessions", "users",
     "input_registry", "part_registry", "audit_log", "audit_chain",
     "run_status", "load_errors", "gate_reports", "licences", "provenance",
@@ -104,6 +104,7 @@ def scan(path: Path) -> list[str]:
     blocks = SQL_FENCE_RE.findall(text) if path.suffix == ".md" else [text] if path.suffix in {".sql", ".yaml", ".yml"} else []
     for block in blocks:
         stripped = re.sub(r"--[^\n]*", "", block)
+        stripped = re.sub(r"do\s+update", "do_update", stripped, flags=re.IGNORECASE)
         for m in REL_RE.finditer(stripped):
             name = m.group(1)
             if not check_relation(name):
