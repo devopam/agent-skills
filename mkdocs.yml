@@ -54,6 +54,7 @@ nav:
       - project-incubation: skills/project-incubation.md
       - python-code-review: skills/python-code-review.md
       - ci-cd-plumber: skills/ci-cd-plumber.md
+      - data-pipeline-design: skills/data-pipeline-design.md
       - pr-review: skills/pr-review.md
       - postgresql-review: skills/postgresql-review.md
   - Evals: evals.md

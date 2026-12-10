@@ -18,6 +18,7 @@ Important notes:
 - [project-incubation](https://devopam.github.io/agent-skills/skills/project-incubation/): Inception and audit modes
 - [python-code-review](https://devopam.github.io/agent-skills/skills/python-code-review/): Eleven-domain scored Python review
 - [ci-cd-plumber](https://devopam.github.io/agent-skills/skills/ci-cd-plumber/): CI/CD scaffold and audit
+- [data-pipeline-design](https://devopam.github.io/agent-skills/skills/data-pipeline-design/): Batch pipeline design and audit
 - [pr-review](https://devopam.github.io/agent-skills/skills/pr-review/): Pre-submit and PR readiness
 - [postgresql-review](https://devopam.github.io/agent-skills/skills/postgresql-review/): Live Postgres review via MCPg
 - [Evals](https://devopam.github.io/agent-skills/evals/): Hand-authored trust cases (51 in 0.13.0)
@@ -30,6 +31,7 @@ Important notes:
 - [project-incubation SKILL.md](https://github.com/devopam/agent-skills/blob/main/skills/project-incubation/SKILL.md): Full incubation / audit instructions
 - [python-code-review SKILL.md](https://github.com/devopam/agent-skills/blob/main/skills/python-code-review/SKILL.md): Full Python review instructions
 - [ci-cd-plumber SKILL.md](https://github.com/devopam/agent-skills/blob/main/skills/ci-cd-plumber/SKILL.md): Full CI/CD skill instructions
+- [data-pipeline-design SKILL.md](https://github.com/devopam/agent-skills/blob/main/skills/data-pipeline-design/SKILL.md): Full data pipeline design and audit instructions
 - [pr-review SKILL.md](https://github.com/devopam/agent-skills/blob/main/skills/pr-review/SKILL.md): Full PR review instructions
 - [postgresql-review SKILL.md](https://github.com/devopam/agent-skills/blob/main/skills/postgresql-review/SKILL.md): Full Postgres review instructions (MCPg Phase 0)
 - [Plugin manifest](https://github.com/devopam/agent-skills/blob/main/.claude-plugin/plugin.json): Claude Code plugin version metadata

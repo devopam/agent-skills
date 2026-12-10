@@ -15,6 +15,7 @@ agentskills.io-compliant client (including Claude Code).
 | [project-incubation](skills/project-incubation.md) | Inception + lifecycle audit of repo structure and architecture |
 | [python-code-review](skills/python-code-review.md) | Scored Python review across 11 domains |
 | [ci-cd-plumber](skills/ci-cd-plumber.md) | CI/CD scaffold and audit with scorecard |
+| [data-pipeline-design](skills/data-pipeline-design.md) | Batch pipeline design and 12-domain audit |
 | [pr-review](skills/pr-review.md) | Pre-submit / PR readiness |
 | [postgresql-review](skills/postgresql-review.md) | Live Postgres audit via MCPg (read-only) |
 

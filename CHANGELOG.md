@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.19.0] - 2026-12-10
+
+### Added
+- **`data-pipeline-design`** — designs batch data pipelines and new sources from a representative-sample analysis (8 phases, one design record per source), and audits existing pipelines across 12 scored domains (identity, bounded restartable units, failure policy, resource profile, contention, staging, partitioning, sample gate, audit trail, observability, licensing). Includes 13 references, a baseline template, a design-record template and an example gate-rules file.
+- 9 evals for `data-pipeline-design` (design, audit, mode detection, out-of-scope streaming).
+- `scripts/check_genericity.py`: in-repo check that example content stays generic (no absolute paths, e-mail addresses, unlisted URL hosts or non-invented SQL relation names).
+- Plugin version **0.19.0**.
+
 ## [0.18.0] - 2026-10-08
 
 ### Fixed

@@ -12,6 +12,7 @@ Hand-authored eval cases for skills in this repo.
 | `nodejs-code-review` | ~5 |
 | `react-code-review` | ~6 |
 | `ci-cd-plumber` | ~8 |
+| `data-pipeline-design` | ~9 |
 | `pr-review` | ~7 |
 | `postgresql-review` | ~6 |
 | `ui-system-review` | ~11 |

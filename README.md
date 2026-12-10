@@ -4,7 +4,7 @@ A collection of [Agent Skills](https://agentskills.io/) — portable,
 version-controlled procedural knowledge for AI coding agents, following the
 open Agent Skills spec.
 
-**Current version:** `0.18.0` (see [CHANGELOG.md](CHANGELOG.md)).
+**Current version:** `0.19.0` (see [CHANGELOG.md](CHANGELOG.md)).
 
 **Documentation:** [devopam.github.io/agent-skills](https://devopam.github.io/agent-skills/) · **Agent index:** [llms.txt](https://devopam.github.io/agent-skills/llms.txt)
 
@@ -18,6 +18,7 @@ open Agent Skills spec.
 | [`nodejs-code-review`](skills/nodejs-code-review/) | Node.js service/API review across 11 domains. | Express/Fastify/Hono/Nest, workers, CLIs. |
 | [`react-code-review`](skills/react-code-review/) | React/Next UI review across 11 domains. | Components, hooks, client security/perf. |
 | [`ci-cd-plumber`](skills/ci-cd-plumber/) | CI/CD scaffold and audit with scored domains. | Pipelines, release automation. |
+| [`data-pipeline-design`](skills/data-pipeline-design/) | Batch pipeline design and 12-domain audit. | New sources, ETL/ELT design, slow or unrestartable loads. |
 | [`pr-review`](skills/pr-review/) | Pre-submit / PR readiness. | Before or during PR review. |
 | [`postgresql-review`](skills/postgresql-review/) | Live PostgreSQL review after MCPg readiness. | Postgres health, schema, security. |
 | [`ui-system-review`](skills/ui-system-review/) | UI system consistency (Web / Apple / Android). | Design-system drift, form factors. |
@@ -37,7 +38,7 @@ Point any agentskills.io-compliant agent at this repo (or copy `skills/<name>/`)
 ### Claude Code plugin
 
 [`.claude-plugin/plugin.json`](.claude-plugin/plugin.json) — validate with
-`claude plugin validate .`. Plugin version tracks **0.18.0**.
+`claude plugin validate .`. Plugin version tracks **0.19.0**.
 
 ## Evals
 
