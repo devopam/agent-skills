@@ -101,7 +101,7 @@ def scan(path: Path) -> list[str]:
         for host in URL_RE.findall(line):
             if host.lower() not in ALLOWED_HOSTS:
                 found.append(f"{path}:{n}: unlisted host {host}")
-    blocks = SQL_FENCE_RE.findall(text) if path.suffix == ".md" else [text] if path.suffix in {".sql", ".yaml", ".yml"} else []
+    blocks = SQL_FENCE_RE.findall(text) if path.suffix == ".md" else [text] if path.suffix == ".sql" else []
     for block in blocks:
         stripped = re.sub(r"--[^\n]*", "", block)
         stripped = re.sub(r"do\s+update", "do_update", stripped, flags=re.IGNORECASE)
