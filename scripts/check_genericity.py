@@ -86,7 +86,7 @@ def check_relation(name: str) -> bool:
         return False
     base = parts[-1]
     # partitions and per-year/part names are derived: orders_2025, events_p01
-    stem = re.sub(r"_(?:\d+|p\d+|default|part\d+)$", "", base)
+    stem = re.sub(r"(?:_(?:\d+|p\d+|default|large|rest|part\d+))+$", "", base)
     return base in ALLOWED_RELATIONS or stem in ALLOWED_RELATIONS
 
 
