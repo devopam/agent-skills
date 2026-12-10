@@ -1,0 +1,58 @@
+# Example sample-gate rules for a generic "orders" stage.
+# Copy to the stage's rules location and adapt. Every check type appears at
+# least once. The gate runs on the sample before any full run of a new or
+# changed stage; a pass is bound to the hash of this file and of the stage code.
+
+stage: orders
+
+sample:
+  path: "sample/orders/*.csv"   # drawn from every input, not the first rows
+  rows: 100000
+
+rules:
+  # row count is within the expected band for the sample
+  - id: orders-rowcount
+    check: row_count_between
+    min: 90000
+    max: 110000
+    severity: block
+
+  # business key is unique within the sample
+  - id: orders-key-unique
+    check: unique
+    columns: [order_id]
+    severity: block
+
+  # required columns are mostly populated
+  - id: orders-customer-null-rate
+    check: null_rate_max
+    column: customer_id
+    max: 0.01
+    severity: block
+
+  # optional column may be sparse, but report a jump
+  - id: orders-coupon-null-rate
+    check: null_rate_max
+    column: coupon_code
+    max: 0.90
+    severity: warn
+
+  # every order line points at an order
+  - id: order-items-fk
+    check: foreign_key
+    columns: [order_id]
+    references: { stage: orders, columns: [order_id] }
+    severity: block
+
+  # status is one of the known values
+  - id: orders-status-values
+    check: value_in
+    column: status
+    values: [new, paid, shipped, cancelled, refunded]
+    severity: warn
+
+  # no record is wildly larger than the analysis found
+  - id: orders-size-p99
+    check: size_p99_max
+    max_bytes: 16384
+    severity: warn

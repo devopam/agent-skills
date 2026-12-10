@@ -1,7 +1,7 @@
 {
   "name": "agent-skills",
-  "version": "0.18.0",
-  "description": "Portable Agent Skills: project-incubation, python/typescript/nodejs/react code-review, ci-cd-plumber, pr-review, postgresql-review, ui-system-review, regulatory-compliance-applicability-scan.",
+  "version": "0.19.0",
+  "description": "Portable Agent Skills: project-incubation, python/typescript/nodejs/react code-review, ci-cd-plumber, data-pipeline-design, pr-review, postgresql-review, ui-system-review, regulatory-compliance-applicability-scan.",
   "author": {
     "name": "Devopam Mittra",
     "email": "devopam@gmail.com"

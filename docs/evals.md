@@ -10,6 +10,7 @@ Hand-authored trust cases live under `evals/<skill>/` in the repository
 | python-code-review | 13 |
 | ui-system-review | 12 |
 | ci-cd-plumber | 8 |
+| data-pipeline-design | 9 |
 | pr-review | 7 |
 | postgresql-review | 6 |
 | react-code-review | 6 |
